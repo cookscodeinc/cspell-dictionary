@@ -14,7 +14,7 @@
     "spellcheck": "cspell lint --no-progress README.md .github/CONTRIBUTING.md scripts/validate.py"
   },
   "devDependencies": {
-    "cspell": "10.6.0"
+    "cspell": "10.7.0"
   },
   "engines": {
     "node": ">=24"
